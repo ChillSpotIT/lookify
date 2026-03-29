@@ -1,6 +1,6 @@
 # ⚠️ DISCLAIMER
 
-## **Beware of imitations / use only the official Lookify release.**
+## **Beware of imitations / use only the official Lookify release**
 
 ### Disclaimer
 
