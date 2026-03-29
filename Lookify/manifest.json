@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Lookify - Simple IP location lookup",
+  "description": "U simply can lookup any IP address with this extension and get all the infos you need for free (all the info is aproximate data, not exact)",
+  "version": "1.0.0",
+
+  "icons": {
+    "16":  "logo/logo16.png",
+    "32":  "logo/logo32.png",
+    "48":  "logo/logo48.png",
+    "128": "logo/logo128.png"
+  },
+
+  "action": {
+    "default_popup": "libs/popup.html",
+    "default_icon": {
+      "16":  "logo/logo16.png",
+      "32":  "logo/logo32.png",
+      "48":  "logo/logo48.png",
+      "128": "logo/logo128.png"
+    },
+    "default_title": "Lookify"
+  },
+
+  "background": {
+    "service_worker": "libs/Background.js"
+  },
+
+  "permissions": [
+    "storage"
+  ],
+
+  "host_permissions": [
+    "https://get.geojs.io/*",
+    "https://fonts.googleapis.com/*",
+    "https://fonts.gstatic.com/*"
+  ]
+}
